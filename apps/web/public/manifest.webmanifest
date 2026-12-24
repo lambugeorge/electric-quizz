@@ -1,0 +1,19 @@
+{
+  "name": "NordicGrid 3D — laborator de antrenament",
+  "short_name": "NordicGrid",
+  "description": "Laborator de tablouri, scheme și defecte. Antrenament, fără autorizare oficială.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0e141b",
+  "theme_color": "#0e141b",
+  "lang": "ro",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

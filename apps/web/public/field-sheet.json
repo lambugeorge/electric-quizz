@@ -1,0 +1,15 @@
+{
+  "title": "Fișă de teren NordicGrid",
+  "disclaimer": "Valori de antrenament. Pe instalație primează schema, manualul și normativul locului.",
+  "colors": [
+    { "code": "BN", "use": "+24 V sau fază, după legendă" },
+    { "code": "BU", "use": "0 V sau neutru, după legendă" },
+    { "code": "BK", "use": "Ieșire senzor 3 fire" },
+    { "code": "WH", "use": "Al doilea semnal, 4 fire" },
+    { "code": "GNYE", "use": "Doar PE" }
+  ],
+  "sensors": {
+    "twoWire": "În serie. Curent de fugă și în repaus."
+  },
+  "loto": ["Identifică sursele", "Oprește și separă", "Blochează și etichetează", "Verifică absența tensiunii", "Abia apoi atingi"]
+}

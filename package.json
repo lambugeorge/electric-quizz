@@ -1,0 +1,23 @@
+{
+  "name": "electrolearn",
+  "private": true,
+  "version": "0.1.0",
+  "description": "ElectroLearn — platformă de studiu pentru instalații electrice și automatizări.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @nordicgrid/web",
+    "build": "npm run build -w @nordicgrid/web",
+    "start": "npm run start -w @nordicgrid/web",
+    "test": "npm run test -w @nordicgrid/catalog && npm run test -w @nordicgrid/sim-engine && npm run test -w @nordicgrid/agents",
+    "typecheck": "npm run typecheck -w @nordicgrid/catalog && npm run typecheck -w @nordicgrid/sim-engine && npm run typecheck -w @nordicgrid/agents && npm run typecheck -w @nordicgrid/web"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
